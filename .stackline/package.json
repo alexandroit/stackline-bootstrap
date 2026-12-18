@@ -1,7 +1,7 @@
 {
   "name": "@stackline/bootstrap",
   "description": "The most popular front-end framework for developing responsive, mobile first projects on the web.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "config": {
     "version_short": "5.3"
   },

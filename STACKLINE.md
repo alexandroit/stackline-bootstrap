@@ -5,8 +5,8 @@ Independent Stackline maintenance of `bootstrap@5.3.8`. Original authors, licens
 ## Install and migrate
 
 ```sh
-npm install @stackline/bootstrap@1.0.5
-npm install bootstrap@npm:@stackline/bootstrap@1.0.5
+npm install @stackline/bootstrap@1.0.6
+npm install bootstrap@npm:@stackline/bootstrap@1.0.6
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.

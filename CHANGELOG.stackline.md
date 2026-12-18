@@ -1,5 +1,12 @@
 # Stackline changelog
 
+## 1.0.6 - 2026-12-18
+
+- Development and build dependencies moved to fixed releases: `astro` 7.5.2 (CVE-2026-126364), `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `css-what` 8.1.0 (CVE-2026-141401), `glob` 14.0.9 (CVE-2026-137196, CVE-2026-144291), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008), `terser` 5.51.4 (CVE-2026-140012), `vite` 8.4.4 (CVE-2026-140097), `vnu-jar` 26.12.17 (CVE-2025-15104).
+- Browser and plugin tests run on `@stackline/karma` 2.0.0 instead of upstream `karma` 6.4.4, whose `glob` 7 dependency has no fixed release (CVE-2026-144291).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 26).
+
 ## 1.0.5 - 2026-11-04
 
 - Make npm select the Stackline README by giving upstream documentation a distinct filename.
